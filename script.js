@@ -86,3 +86,5 @@ console.log(myAge)
 
 myAge -= 4; //myAge-4
 console.log(myAge)
+
+//Recap de conceptes
